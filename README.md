@@ -54,7 +54,7 @@
 
 ## Notable Projects:
 
-### [Container & Kubernetes Security Scanner](https://github.com/Aditi-N-28/MiniProject_CDV_1)  
+### [Container & Kubernetes Security Scanner](https://github.com/Aditi-N-28/Container-and-k8s-security-scanner-)  
 *Mini Project | CDV_01*  
 **Docker, Kubernetes, Jenkins, Trivy, Falco, eBPF, Python, FastAPI, Isolation Forest**  
 > Built a DevSecOps system that gates container and Kubernetes deployments with vulnerability scans, then detects runtime anomalies with Falco and machine learning.
