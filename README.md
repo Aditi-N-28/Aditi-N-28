@@ -54,10 +54,10 @@
 
 ## Notable Projects:
 
-### Meghalaya Migration & Urban Growth Dashboard  
-*Jan 2026 | Hackathon Project*  
-**Python 3.13, Streamlit, DuckDB**  
-> Engineered a real-time analytic tool to visualize population movement via Aadhaar trends.
+### [Container & Kubernetes Security Scanner](https://github.com/Aditi-N-28/MiniProject_CDV_1)  
+*Mini Project | CDV_01*  
+**Docker, Kubernetes, Jenkins, Trivy, Falco, eBPF, Python, FastAPI, Isolation Forest**  
+> Built a DevSecOps system that gates container and Kubernetes deployments with vulnerability scans, then detects runtime anomalies with Falco and machine learning.
 
 ---
 
