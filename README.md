@@ -61,14 +61,14 @@
 
 ---
 
-### RouteWise: Intelligence-Driven Personal Safety & Navigation  
+### [RouteWise: Intelligence-Driven Personal Safety & Navigation](https://github.com/Aditi-N-28/RouteWise)  
 *Jan 2026 | Hackathon Project*  
 **Flutter, Dart, Google Maps SDK, Directions API, Places API**  
 > Developed a navigation MVP prioritizing the "safest route" in urban environments.
 
 ---
 
-### ArthaMind: AI-Driven Financial Intelligence Platform  
+### [ArthaMind: AI-Driven Financial Intelligence Platform](https://github.com/Aditi-N-28/ArthaMind)  
 *Nov 2025 | Hackathon Project*  
 **React, Firebase, Tailwind CSS, TypeScript, Replit**  
 > Built a platform leveraging AI for actionable financial insights.
